@@ -1,0 +1,97 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.blue {
+    position: absolute;
+    width: 25%;
+    height: auto;
+    top: 8%;
+    left: 8%;
+}
+
+.purple {
+    position: absolute;
+    width: auto;
+    height: 25%;
+    top: 7%;
+    left: 45.5%;
+}
+
+.pink {
+    position: absolute;
+    width: 25%;
+    height: auto;
+    top: 8%;
+    right: 8%;
+}
+
+.bluegreen {
+    position: absolute;
+    width: 25%;
+    height: auto;
+    top: 42%;
+    left: 8%;
+}
+
+.red {
+    position: absolute;
+    width: 25%;
+    height: auto;
+    top: 42%;
+    right: 8%;
+}
+
+.green {
+    position: absolute;
+    width: 25%;
+    height: auto;
+    bottom: 8%;
+    left: 8%;
+}
+
+.yellow {
+    position: absolute;
+    width: auto;
+    height: 25%;
+    bottom: 8%;
+    left: 45.5%;
+}
+
+.orange {
+    position: absolute;
+    width: 25%;
+    height: auto;
+    bottom: 8%;
+    right: 8%;
+}
+
+.back {
+    width: 3%;
+    height: auto;
+    position: absolute;
+    top: 3%;
+    left: 2%;
+    cursor: pointer;
+}
+
+.blue:hover,
+.purple:hover,
+.pink:hover,
+.bluegreen:hover,
+.red:hover,
+.green:hover,
+.yellow:hover,
+.orange:hover {
+    transform: scale(1.03);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
